@@ -65,7 +65,6 @@ Focus areas:
 
 ## Other public work
 
-- [Career Ops](https://github.com/AHGesports/career-ops): AI-assisted job search system built around repeatable workflows, pipeline tracking, report generation, and batch processing.
 - [Life Workout Tracker](https://github.com/AHGesports/life-workout-tracker): small local tracker using editable TSV files and static HTML graphs for weight trends and workout consistency.
 
 ## Toolbox
@@ -79,10 +78,3 @@ Automation/AI    Playwright, Puppeteer, Selenium, browser-use, LangChain, MCP, O
 Infrastructure   Docker, Azure, Vercel, GitHub Actions, GitLab, Gitea, Linux
 ```
 
-## How I build
-
-- Keep the first version simple enough to finish.
-- Split systems into services only when the boundary is real.
-- Use tests where they protect behavior, contracts, and hard-to-reproduce bugs.
-- Prefer boring, debuggable code over clever code.
-- Document the parts that would slow down the next person.
