@@ -33,7 +33,7 @@ Some code is private or commercial, so I use this profile to show the parts I ca
 
 AI-powered browser automation with visual workflows, browser profile orchestration, scheduling, queue workers, and multi-provider LLM support.
 
-[Watch the demo video](https://www.arshiahemati.com/video/video.mp4) | [Visit Elyt](https://elyt-ai.com/)
+[Watch the demo video](https://www.arshiahemati.com/video/video.mp4) | [Visit Elyt](https://elyt-ai.com/) | [Showcase repo](https://github.com/AHGesports/elyt-ai-showcase)
 
 What is inside:
 
@@ -63,9 +63,12 @@ Focus areas:
 - Database branching experiments for isolated agent state and memory.
 - Integrations with local and cloud-hosted services.
 
-## Other public work
+## Pinned public projects
 
-- [Life Workout Tracker](https://github.com/AHGesports/life-workout-tracker): small local tracker using editable TSV files and static HTML graphs for weight trends and workout consistency.
+- [elyt-ai-showcase](https://github.com/AHGesports/elyt-ai-showcase): public showcase for Elyt, my private AI browser automation platform. Covers the product story, architecture, and the parts I can share publicly.
+- [life-workout-tracker](https://github.com/AHGesports/life-workout-tracker): offline-friendly tracker using editable TSV files and static HTML graphs for weight trends and workout consistency.
+- [HotelManagementApp](https://github.com/AHGesports/HotelManagementApp): hotel booking showcase built with ASP.NET Core Razor Pages, SQL Server, Dapper, and WPF.
+- [sim](https://github.com/AHGesports/sim): fork of the Sim AI agent workflow platform, useful for studying and experimenting with open-source workflow builders.
 
 ## Toolbox
 
