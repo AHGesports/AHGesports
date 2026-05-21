@@ -1,28 +1,61 @@
-# Arshia Hemati
+<p align="center">
+  <a href="https://www.arshiahemati.com">
+    <img src="./assets/portfolio-home.jpg" alt="Arshia Hemati portfolio homepage" width="100%">
+  </a>
+</p>
 
-Full-stack engineer building AI automation products, workflow tools, and practical web apps.
+<h1 align="center">Arshia Hemati</h1>
 
-<p>
-  <a href="https://www.arshiahemati.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-arshiahemati.com-111111?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://linkedin.com/in/arshia-hemati-5358742ab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Arshia%20Hemati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:arshia.hemati@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-arshia.hemati%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<p align="center">
+  Full-stack engineer building AI automation products, workflow tools, and practical web apps.
+</p>
+
+<p align="center">
+  <a href="https://www.arshiahemati.com"><img src="./assets/contact-portfolio.svg" alt="Open portfolio" height="46"></a>
+  <a href="https://linkedin.com/in/arshia-hemati-5358742ab"><img src="./assets/contact-linkedin.svg" alt="Open LinkedIn profile" height="46"></a>
+  <a href="mailto:arshia.hemati@gmail.com"><img src="./assets/contact-email.svg" alt="Send email" height="46"></a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,python,dotnet,angular,nodejs,express,fastapi,postgres,mysql,docker,azure,github,vercel" alt="Core technology stack">
 </p>
 
 I like building products that turn messy workflows into something people can actually use: browser automation, job queues, agent workflows, dashboards, local tools, and polished frontends.
 
 Some of my bigger projects are private or commercial, so this profile focuses on the public previews and the parts I can show clearly.
 
-## Project previews
+## Featured builds
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.arshiahemati.com/video/video.mp4">
+        <img src="./assets/elyt-demo.jpg" alt="Elyt automation demo video preview" width="100%">
+      </a>
+      <h3>Elyt</h3>
+      <p>AI-powered browser automation platform with workflow execution, browser profile orchestration, scheduling, queue workers, and multi-provider LLM support.</p>
+      <p>
+        <a href="https://www.arshiahemati.com/video/video.mp4">Watch demo video</a>
+        &nbsp;|&nbsp;
+        <a href="https://elyt-ai.com/">Visit site</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/portfolio-projects.jpg" alt="Portfolio projects section showing Elyt and Synth" width="100%">
+      <h3>Portfolio website</h3>
+      <p>My public portfolio, built with Astro and Tailwind CSS. It presents Elyt, Synth, technical skills, contact flows, and live project visuals in one fast static site.</p>
+      <p>
+        <a href="https://www.arshiahemati.com">Live site</a>
+        &nbsp;|&nbsp;
+        <a href="https://github.com/AHGesports/litefolio">Repository</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Current projects
 
 ### Elyt
-
-AI-powered browser automation platform with workflow execution, browser profile orchestration, scheduling, queue workers, and multi-provider LLM support.
-
-<a href="https://www.arshiahemati.com/video/video.mp4">
-  <img src="https://www.arshiahemati.com/video/poster.webp" alt="Elyt workflow builder preview" width="100%">
-</a>
-
-[Watch demo video](https://www.arshiahemati.com/video/video.mp4) | [Visit Elyt](https://elyt-ai.com/)
 
 What I built into it:
 
@@ -34,8 +67,6 @@ What I built into it:
 ### Synth
 
 Agent and workflow management platform in development. It started from the lessons learned while building Elyt: agents need state, tools, retries, isolation, and a way to run useful work without turning the whole system into a black box.
-
-<img src="https://www.arshiahemati.com/assets/simNeon.svg" alt="Synth agent workflow preview" width="100%">
 
 Focus areas:
 
@@ -65,17 +96,6 @@ Small local tracker for life and workout metrics using editable TSV files and st
 - No heavy app stack for something that should stay easy to maintain.
 
 [View repository](https://github.com/AHGesports/life-workout-tracker)
-
-### Portfolio
-
-My personal portfolio site, built with Astro and Tailwind CSS.
-
-- Custom project sections for Elyt and Synth.
-- Skills grouped by domain instead of one giant list.
-- Contact flow with email and booking links.
-- Static deployment focused on speed and easy hosting.
-
-[Live site](https://www.arshiahemati.com) | [View repository](https://github.com/AHGesports/litefolio)
 
 ## Stack I use most
 

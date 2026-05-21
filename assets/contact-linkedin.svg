@@ -1,0 +1,8 @@
+<svg width="180" height="46" viewBox="0 0 180 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="179" height="45" rx="22.5" fill="#0B0F14"/>
+  <rect x="0.5" y="0.5" width="179" height="45" rx="22.5" stroke="#293241"/>
+  <circle cx="25" cy="23" r="12" fill="#0A66C2"/>
+  <text x="19" y="28" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">in</text>
+  <text x="48" y="20" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.08em">LINKEDIN</text>
+  <text x="48" y="32" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10">connect with me</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="170" height="46" viewBox="0 0 170 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="169" height="45" rx="22.5" fill="#0B0F14"/>
+  <rect x="0.5" y="0.5" width="169" height="45" rx="22.5" stroke="#293241"/>
+  <circle cx="25" cy="23" r="12" fill="#EA4335"/>
+  <path d="M18.5 19.5h13v8h-13v-8Z" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="m19 20 6 4.5 6-4.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="20" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.08em">EMAIL</text>
+  <text x="48" y="32" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10">say hello</text>
+</svg>
